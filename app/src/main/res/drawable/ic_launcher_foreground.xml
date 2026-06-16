@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <group
+        android:scaleX="0.85"
+        android:scaleY="0.85"
+        android:translateX="15"
+        android:translateY="15">
+        <!-- "KOM" and "RAS" -->
+        <path
+            android:strokeColor="#000000"
+            android:strokeWidth="10"
+            android:strokeLineJoin="miter"
+            android:strokeLineCap="butt"
+            android:pathData="
+                M 19 70 V 100 M 19 82 L 35 70 M 24 78 L 37 100
+                M 46 85 A 12 15 0 1 1 70 85 A 12 15 0 1 1 46 85
+                M 85 100 V 70 L 96 85 L 107 70 V 100
+
+                M 19 110 V 140 M 19 110 H 27 A 10 10 0 0 1 27 130 H 19 M 25 130 L 35 140
+                M 46 140 L 58 110 L 70 140 M 51 130 H 65
+                M 106 115 A 8 8 0 0 0 89 118 C 89 127 106 125 106 133 A 8 8 0 0 1 89 136
+            " />
+        <!-- Big 'A' Inverted V -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M 143 50 H 159 L 186 150 H 166 L 151 88 L 136 150 H 116 Z" />
+        <!-- Big 'A' Comma Crossbar -->
+        <path
+            android:fillColor="#000000"
+            android:pathData="M 143 120 A 8 8 0 1 1 159 120 C 159 133 149 140 139 140 C 149 137 154 130 154 120 Z" />
+    </group>
+</vector>
